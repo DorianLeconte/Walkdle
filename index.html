@@ -1,39 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-  <title>Walkdle</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walkdle</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <header>
+        <h1>Walkdle</h1>
+    </header>
 
-<h1>Walkdle</h1>
+    <main>
+        <div id="endroit">
+            <div id="grille">
+                <h3>Voici l'endroit du jour</h3>
+                <h2 id="placeName">Nom</h2>
+                <img id="image" src="data/CaenDefault.png" alt="Endroit du jour">
+                <p>J'ajouterai des vraies images après</p>
+                <a id="lien" href="" target="_blank" rel="noopener noreferrer">Google Maps</a>
+                <button id="bouton" type="button">Valider</button>
+            </div>
+        </div>
 
+        <div id="dex">
+            <h3>WalkDex</h3>
+            <h6 id="total">Total : X</h6>
+            <div id="dex-grid"></div>
+        </div>
+    </main>
 
-<div id="endroit">
-    <div id="grille">
-        <h3>Voici l'endroit du jour</h3>
-        <h2 id="placeName">Nom</h2>
-        <img id="image" src="data/CaenDefault.png">
-        <p>J'ajouterais des vraies images après</p>
-        <a id="lien" href="">google maps</a>
-        <div id="bouton">valider</div>
-    </div>
-</div>
+    <footer>
+        <button id="dexButton" type="button">Dex</button>
+        <button id="todayButton" type="button">Today</button>
+        <button id="mapButton" type="button" disabled>Map non implémentée</button>
+    </footer>
 
-
-<footer>
-    <div class="hidden"></div>
-    <div id="today">Today</div>
-    <div class="hidden"></div>
-
-    <div id="Dex">dex non implémenté</div>
-    <div id="map">map non implémenté</div>
-    <div id="something">something non implémenté</div>
-</footer>
-
-
+    <script src="data/places.js"></script>
+    <script src="data/storage.js"></script>
+    <script src="data/dex.js"></script>
+    <script src="main.js"></script>
 </body>
 </html>
-
-<script src="script.js"></script>
